@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cedric Nails Art — MIC Building, Kigali</title>
+  <style>
+    :root {
+      --purple-dark: #2d0b36;
+      --purple-mid: #4a154b;
+      --rose: #d95b96;
+      --cream: #fdf6e3;
+      --gold: #f3c669;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--purple-dark);
+      color: var(--cream);
+      line-height: 1.5;
+    }
+    .holiday-banner {
+      background: linear-gradient(90deg, #7a1c2e, #a32638);
+      color: #fff;
+      text-align: center;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: rgba(45, 11, 54, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(243, 198, 105, 0.25);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+    }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--gold);
+      background: var(--purple-mid);
+    }
+    .lang-switch {
+      display: flex;
+      gap: 6px;
+    }
+    .lang-switch button {
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--cream);
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--gold);
+      color: var(--purple-dark);
+    }
+    .hero {
+      position: relative;
+      padding: 56px 18px;
+      text-align: center;
+      background:
+        linear-gradient(rgba(45, 11, 54, 0.78), rgba(74, 21, 75, 0.86)),
+        url("hero-bg.jpg") center/cover no-repeat;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 0.8rem;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .tagline {
+      color: var(--gold);
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 22px;
+      opacity: 0.95;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--rose);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px 16px;
+      display: grid;
+      gap: 24px;
+    }
+    .card {
+      background: rgba(74, 21, 75, 0.65);
+      border: 1px solid rgba(243, 198, 105, 0.25);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    h2 {
+      color: var(--gold);
+      margin-bottom: 12px;
+      font-size: 1.25rem;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip {
+      background: rgba(45, 11, 54, 0.85);
+      border: 1px solid rgba(217, 91, 150, 0.5);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    form {
+      display: grid;
+      gap: 12px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(243, 198, 105, 0.35);
+      background: #220729;
+      color: var(--cream);
+      font-size: 0.95rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+    footer {
+      text-align: center;
+      padding: 24px 16px 36px;
+      font-size: 0.9rem;
+      opacity: 0.92;
+      border-top: 1px solid rgba(243, 198, 105, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="holiday-banner" id="banner">Noheli Nziza &amp; Umwaka Mushya Muhire 2027! Fata gahunda yawe hakiri kare.</div>
+
+  <header>
+    <div class="brand">
+      <img src="logo.jpg" alt="Cedric Nails Art Logo" onerror="this.style.display='none'" />
+      <span>Cedric Nails Art</span>
+    </div>
+    <div class="lang-switch" aria-label="Language switcher">
+      <button type="button" data-lang="rw" class="active">RW</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="fr">FR</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="badge" id="locationBadge">MIC BUILDING • KIGALI, RWANDA</div>
+    <h1 id="heroTitle">Ubwiza bw'Inzara Zawe mu Buryo Budasanzwe</h1>
+    <div class="tagline">Come &amp; Get Professional Gel</div>
+    <p id="heroDesc">Manicure, Pedicure, Acrylic, Gel, 3D Nail Art, Cat Eye, Ombre, Makeup, Eyelashes, Massaging, Barbering, Home Service &amp; Bridal Parties.</p>
+    <a class="btn" href="#booking" id="heroCta">Fata Gahunda Ubu</a>
+  </section>
+
+  <main>
+    <section class="card">
+      <h2 id="servicesTitle">Serivisi Zacu</h2>
+      <div class="services">
+        <span class="chip">Manicure</span>
+        <span class="chip">Pedicure</span>
+        <span class="chip">Acrylic Nails</span>
+        <span class="chip">Gel Nails</span>
+        <span class="chip">Toe Polish Change</span>
+        <span class="chip">3D Nail Art</span>
+        <span class="chip">Cat Eye</span>
+        <span class="chip">Ombre</span>
+        <span class="chip">Makeup Walk-in</span>
+        <span class="chip">Bridal Makeup</span>
+        <span class="chip">Eyelashes</span>
+        <span class="chip">Massaging</span>
+        <span class="chip">Barbering</span>
+        <span class="chip">Home Service &amp; Bridal Parties</span>
+      </div>
+    </section>
+
+    <section class="card" id="booking">
+      <h2 id="bookingTitle">Fata Gahunda kuri WhatsApp</h2>
+      <form id="bookingForm">
+        <input type="text" id="clientName" placeholder="Izina ryawe" required />
+        <select id="serviceSelect">
+          <option value="Gel Nails">Gel Nails</option>
+          <option value="Acrylic Nails">Acrylic Nails</option>
+          <option value="3D Nail Art">3D Nail Art</option>
+          <option value="Cat Eye">Cat Eye</option>
+          <option value="Ombre">Ombre</option>
+          <option value="Manicure & Pedicure">Manicure &amp; Pedicure</option>
+          <option value="Bridal Makeup & Nails">Bridal Makeup &amp; Nails</option>
+          <option value="Home Service">Home Service</option>
+        </select>
+        <input type="text" id="dateTime" placeholder="Itariki n'isaha (urugero: 28/12/2026, 14:00)" />
+        <textarea id="notes" rows="2" placeholder="Ibindi byifuzo (MTN MoMo / BK Pay)"></textarea>
+        <div class="actions">
+          <button type="submit" class="btn" id="sendBtn">Ohereza kuri WhatsApp</button>
+          <button type="button" class="btn btn-secondary" id="copyBtn">Kopiya Ubutumwa</button>
+        </div>
+      </form>
+      <p id="statusMsg" style="margin-top:10px;color:var(--gold);"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>MIC Building, Kigali</strong> • MTN Mobile Money &amp; BK Pay</p>
+    <p>WhatsApp: +250 784 123 181 • +250 795 459 084 • +250 735 284 076</p>
+    <p>@Cedricnailsart (TikTok, Instagram, YouTube, Facebook, X)</p>
+  </footer>
+
+  <script>
+    const copy = {
+      rw: {
+        banner: "Noheli Nziza & Umwaka Mushya Muhire 2027! Fata gahunda yawe hakiri kare.",
+        title: "Ubwiza bw'Inzara Zawe mu Buryo Budasanzwe",
+        desc: "Manicure, Pedicure, Acrylic, Gel, 3D Nail Art, Cat Eye, Ombre, Makeup, Eyelashes, Massaging, Barbering, Home Service & Bridal Parties.",
+        cta: "Fata Gahunda Ubu",
+        services: "Serivisi Zacu",
+        booking: "Fata Gahunda kuri WhatsApp",
+        send: "Ohereza kuri WhatsApp",
+        copyBtn: "Kopiya Ubutumwa",
+        copied: "Ubutumwa bwakopowe!",
+        msg: (n, s, d, notes) => `Muraho Cedric Nails Art (MIC Building), nitwa ${n || "Umukiriya"}. Ndashaka gufata gahunda ya ${s} (${d || "igihe kizavugwaho"}). ${notes ? "Icyitonderwa: " + notes : ""}`
+      },
+      en: {
+        banner: "Merry Christmas & Happy New Year 2027! Book your appointment early.",
+        title: "Elevate Your Nails in Style",
+        desc: "Manicure, Pedicure, Acrylic, Gel, 3D Nail Art, Cat Eye, Ombre, Makeup, Eyelashes, Massaging, Barbering, Home Service & Bridal Parties.",
+        cta: "Book Appointment Now",
+        services: "Our Services",
+        booking: "Book via WhatsApp",
+        send: "Send on WhatsApp",
+        copyBtn: "Copy Message",
+        copied: "Message copied!",
+        msg: (n, s, d, notes) => `Hello Cedric Nails Art (MIC Building), I am ${n || "a client"}. I would like to book ${s} (${d || "flexible time"}). ${notes ? "Notes: " + notes : ""}`
+      },
+      fr: {
+        banner: "Joyeux Noël & Bonne Année 2027 ! Réservez votre rendez-vous dès maintenant.",
+        title: "Sublimez Vos Ongles avec Élégance",
+        desc: "Manicure, Pedicure, Acrylic, Gel, 3D Nail Art, Cat Eye, Ombre, Makeup, Eyelashes, Massaging, Barbering, Home Service & Bridal Parties.",
+        cta: "Réserver Maintenant",
+        services: "Nos Services",
+        booking: "Réserver sur WhatsApp",
+        send: "Envoyer sur WhatsApp",
+        copyBtn: "Copier le Message",
+        copied: "Message copié !",
+        msg: (n, s, d, notes) => `Bonjour Cedric Nails Art (MIC Building), je suis ${n || "un client"}. Je souhaite réserver ${s} (${d || "horaire à confirmer"}). ${notes ? "Note : " + notes : ""}`
+      }
+    };
+
+    let currentLang = "rw";
+    const buttons = document.querySelectorAll(".lang-switch button");
+
+    function applyLang(lang) {
+      currentLang = lang;
+      const t = copy[lang];
+      document.getElementById("banner").textContent = t.banner;
+      document.getElementById("heroTitle").textContent = t.title;
+      document.getElementById("heroDesc").textContent = t.desc;
+      document.getElementById("heroCta").textContent = t.cta;
+      document.getElementById("servicesTitle").textContent = t.services;
+      document.getElementById("bookingTitle").textContent = t.booking;
+      document.getElementById("sendBtn").textContent = t.send;
+      document.getElementById("copyBtn").textContent = t.copyBtn;
+      buttons.forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+    }
+
+    buttons.forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+
+    function buildMessage() {
+      const t = copy[currentLang];
+      return t.msg(
+        document.getElementById("clientName").value.trim(),
+        document.getElementById("serviceSelect").value,
+        document.getElementById("dateTime").value.trim(),
+        document.getElementById("notes").value.trim()
+      );
+    }
+
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const text = encodeURIComponent(buildMessage());
+      window.open(`https://wa.me/250784123181?text=${text}`, "_blank", "noopener");
+    });
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      const msg = buildMessage();
+      try {
+        await navigator.clipboard.writeText(msg);
+        document.getElementById("statusMsg").textContent = copy[currentLang].copied;
+      } catch {
+        document.getElementById("statusMsg").textContent = msg;
+      }
+    });
+  </script>
+</body>
+</html>
